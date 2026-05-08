@@ -1,10 +1,5 @@
 import streamlit as st
 
-from src.charts import plot_cumulative_return, plot_drawdown, plot_price_with_moving_averages
-from src.data_loader import load_price_data
-from src.indicators import add_indicators, calculate_summary_metrics
-from src.report_generator import generate_report
-
 
 st.set_page_config(page_title="AI Financial Analyst", layout="wide")
 
@@ -20,6 +15,11 @@ period = st.sidebar.selectbox(
 
 if st.sidebar.button("Run Analysis", type="primary"):
     try:
+        from src.charts import plot_cumulative_return, plot_drawdown, plot_price_with_moving_averages
+        from src.data_loader import load_price_data
+        from src.indicators import add_indicators, calculate_summary_metrics
+        from src.report_generator import generate_report
+
         df = load_price_data(ticker, period)
         df = add_indicators(df)
         metrics = calculate_summary_metrics(df)
