@@ -3,6 +3,4 @@ numpy
 matplotlib
 streamlit
 yfinance
-openai
-python-dotenv
 requests
