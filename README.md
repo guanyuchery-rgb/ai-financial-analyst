@@ -20,6 +20,7 @@ Users enter a stock ticker and time range. The app fetches historical price data
 ```text
 ai-financial-analyst/
 ├── app.py
+├── streamlit_app.py
 ├── requirements.txt
 ├── src/
     ├── data_loader.py
@@ -36,6 +37,8 @@ ai-financial-analyst/
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+For Streamlit Community Cloud, use either `app.py` or `streamlit_app.py` as the main file path.
 
 ## Metrics
 
